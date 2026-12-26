@@ -1,0 +1,2106 @@
+{
+  "generatedAt": "2026-12-26T12:05:03.626Z",
+  "totalLevels": 100,
+  "maxStars": 300,
+  "totalCrystals": 327,
+  "chapters": [
+    {
+      "index": 1,
+      "key": "lab",
+      "name": "Research Laboratory",
+      "range": [
+        1,
+        10
+      ],
+      "mechanicTag": "Core Flipping"
+    },
+    {
+      "index": 2,
+      "key": "reactor",
+      "name": "Industrial Reactor",
+      "range": [
+        11,
+        20
+      ],
+      "mechanicTag": "Hazards & Lifts"
+    },
+    {
+      "index": 3,
+      "key": "power",
+      "name": "Power Distribution",
+      "range": [
+        21,
+        30
+      ],
+      "mechanicTag": "Gravity Batteries"
+    },
+    {
+      "index": 4,
+      "key": "polarity",
+      "name": "Polarity Laboratory",
+      "range": [
+        31,
+        40
+      ],
+      "mechanicTag": "Polarity Gates"
+    },
+    {
+      "index": 5,
+      "key": "assembly",
+      "name": "Mechanical Assembly",
+      "range": [
+        41,
+        50
+      ],
+      "mechanicTag": "Crates & Doors"
+    },
+    {
+      "index": 6,
+      "key": "foundry",
+      "name": "Magnetic Foundry",
+      "range": [
+        51,
+        60
+      ],
+      "mechanicTag": "Gravity Zones"
+    },
+    {
+      "index": 7,
+      "key": "quantum",
+      "name": "Quantum Transit",
+      "range": [
+        61,
+        70
+      ],
+      "mechanicTag": "Paired Portals"
+    },
+    {
+      "index": 8,
+      "key": "orbital",
+      "name": "Orbital Observatory",
+      "range": [
+        71,
+        80
+      ],
+      "mechanicTag": "Momentum Mix"
+    },
+    {
+      "index": 9,
+      "key": "containment",
+      "name": "Containment Failure",
+      "range": [
+        81,
+        90
+      ],
+      "mechanicTag": "Emergency Trial"
+    },
+    {
+      "index": 10,
+      "key": "core",
+      "name": "Singularity Core",
+      "range": [
+        91,
+        100
+      ],
+      "mechanicTag": "Final Mastery"
+    }
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "uid": "ch01-001-first-flip",
+      "chapter": 1,
+      "theme": "lab",
+      "name": "First Flip",
+      "difficulty": "intro",
+      "parTime": 10,
+      "crystals": 3,
+      "mechanics": [
+        "flip"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.85,
+      "timingFlag": "ok",
+      "nodesExplored": 120
+    },
+    {
+      "id": 2,
+      "uid": "ch01-002-dual-deck",
+      "chapter": 1,
+      "theme": "lab",
+      "name": "Dual Deck",
+      "difficulty": "intro",
+      "parTime": 12,
+      "crystals": 3,
+      "mechanics": [
+        "flip"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 5.4,
+      "timingFlag": "ok",
+      "nodesExplored": 162
+    },
+    {
+      "id": 3,
+      "uid": "ch01-003-step-shift",
+      "chapter": 1,
+      "theme": "lab",
+      "name": "Step Shift",
+      "difficulty": "intro",
+      "parTime": 14,
+      "crystals": 4,
+      "mechanics": [
+        "flip"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.42,
+      "timingFlag": "ok",
+      "nodesExplored": 87
+    },
+    {
+      "id": 4,
+      "uid": "ch01-004-iron-teeth",
+      "chapter": 1,
+      "theme": "lab",
+      "name": "Iron Teeth",
+      "difficulty": "easy",
+      "parTime": 14,
+      "crystals": 3,
+      "mechanics": [
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.15,
+      "timingFlag": "ok",
+      "nodesExplored": 56
+    },
+    {
+      "id": 5,
+      "uid": "ch01-005-sawtooth-hall",
+      "chapter": 1,
+      "theme": "lab",
+      "name": "Sawtooth Hall",
+      "difficulty": "easy",
+      "parTime": 17,
+      "crystals": 4,
+      "mechanics": [
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.97,
+      "timingFlag": "ok",
+      "nodesExplored": 50
+    },
+    {
+      "id": 6,
+      "uid": "ch01-006-needle-pass",
+      "chapter": 1,
+      "theme": "lab",
+      "name": "Needle Pass",
+      "difficulty": "easy",
+      "parTime": 18,
+      "crystals": 4,
+      "mechanics": [
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 5.48,
+      "timingFlag": "ok",
+      "nodesExplored": 50
+    },
+    {
+      "id": 7,
+      "uid": "ch01-007-pulse-beam",
+      "chapter": 1,
+      "theme": "lab",
+      "name": "Pulse Beam",
+      "difficulty": "easy",
+      "parTime": 18,
+      "crystals": 3,
+      "mechanics": [
+        "lasers",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.77,
+      "timingFlag": "ok",
+      "nodesExplored": 153
+    },
+    {
+      "id": 8,
+      "uid": "ch01-008-carrier-track",
+      "chapter": 1,
+      "theme": "lab",
+      "name": "Carrier Track",
+      "difficulty": "easy",
+      "parTime": 20,
+      "crystals": 4,
+      "mechanics": [
+        "moving",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 6.55,
+      "timingFlag": "ok",
+      "nodesExplored": 814
+    },
+    {
+      "id": 9,
+      "uid": "ch01-009-vertical-lift",
+      "chapter": 1,
+      "theme": "lab",
+      "name": "Vertical Lift",
+      "difficulty": "medium",
+      "parTime": 22,
+      "crystals": 4,
+      "mechanics": [
+        "moving",
+        "lasers",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 7.77,
+      "timingFlag": "ok",
+      "nodesExplored": 5167
+    },
+    {
+      "id": 10,
+      "uid": "ch01-010-crossfire-lab",
+      "chapter": 1,
+      "theme": "lab",
+      "name": "Crossfire Lab",
+      "difficulty": "medium",
+      "parTime": 24,
+      "crystals": 5,
+      "mechanics": [
+        "moving",
+        "lasers",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 6.33,
+      "timingFlag": "ok",
+      "nodesExplored": 494
+    },
+    {
+      "id": 11,
+      "uid": "ch02-011-drop-hammer",
+      "chapter": 2,
+      "theme": "reactor",
+      "name": "Drop Hammer",
+      "difficulty": "medium",
+      "parTime": 22,
+      "crystals": 4,
+      "mechanics": [
+        "crushers",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.5,
+      "timingFlag": "ok",
+      "nodesExplored": 96
+    },
+    {
+      "id": 12,
+      "uid": "ch02-012-phase-gate",
+      "chapter": 2,
+      "theme": "reactor",
+      "name": "Phase Gate",
+      "difficulty": "medium",
+      "parTime": 22,
+      "crystals": 4,
+      "mechanics": [
+        "barriers",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 8.57,
+      "timingFlag": "ok",
+      "nodesExplored": 2920
+    },
+    {
+      "id": 13,
+      "uid": "ch02-013-piston-vault",
+      "chapter": 2,
+      "theme": "reactor",
+      "name": "Piston Vault",
+      "difficulty": "medium",
+      "parTime": 25,
+      "crystals": 5,
+      "mechanics": [
+        "crushers",
+        "barriers",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.17,
+      "timingFlag": "ok",
+      "nodesExplored": 39
+    },
+    {
+      "id": 14,
+      "uid": "ch02-014-transit-array",
+      "chapter": 2,
+      "theme": "reactor",
+      "name": "Transit Array",
+      "difficulty": "medium",
+      "parTime": 26,
+      "crystals": 5,
+      "mechanics": [
+        "moving",
+        "lasers",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.65,
+      "timingFlag": "ok",
+      "nodesExplored": 58
+    },
+    {
+      "id": 15,
+      "uid": "ch02-015-mirror-chamber",
+      "chapter": 2,
+      "theme": "reactor",
+      "name": "Mirror Chamber",
+      "difficulty": "medium",
+      "parTime": 26,
+      "crystals": 5,
+      "mechanics": [
+        "crushers",
+        "barriers",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 5.3,
+      "timingFlag": "ok",
+      "nodesExplored": 427
+    },
+    {
+      "id": 16,
+      "uid": "ch02-016-relay-run",
+      "chapter": 2,
+      "theme": "reactor",
+      "name": "Relay Run",
+      "difficulty": "hard",
+      "parTime": 28,
+      "crystals": 5,
+      "mechanics": [
+        "moving",
+        "lasers",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.68,
+      "timingFlag": "ok",
+      "nodesExplored": 46
+    },
+    {
+      "id": 17,
+      "uid": "ch02-017-heavy-sector",
+      "chapter": 2,
+      "theme": "reactor",
+      "name": "Heavy Sector",
+      "difficulty": "hard",
+      "parTime": 28,
+      "crystals": 5,
+      "mechanics": [
+        "crushers",
+        "barriers",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 5.85,
+      "timingFlag": "ok",
+      "nodesExplored": 1061
+    },
+    {
+      "id": 18,
+      "uid": "ch02-018-orbital-lift",
+      "chapter": 2,
+      "theme": "reactor",
+      "name": "Orbital Lift",
+      "difficulty": "hard",
+      "parTime": 30,
+      "crystals": 5,
+      "mechanics": [
+        "moving",
+        "lasers",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 5.33,
+      "timingFlag": "ok",
+      "nodesExplored": 441
+    },
+    {
+      "id": 19,
+      "uid": "ch02-019-core-lockdown",
+      "chapter": 2,
+      "theme": "reactor",
+      "name": "Core Lockdown",
+      "difficulty": "hard",
+      "parTime": 32,
+      "crystals": 6,
+      "mechanics": [
+        "crushers",
+        "barriers",
+        "lasers",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 6.03,
+      "timingFlag": "ok",
+      "nodesExplored": 1668
+    },
+    {
+      "id": 20,
+      "uid": "ch02-020-apex-escape",
+      "chapter": 2,
+      "theme": "reactor",
+      "name": "Apex Escape",
+      "difficulty": "hard",
+      "parTime": 36,
+      "crystals": 6,
+      "mechanics": [
+        "moving",
+        "crushers",
+        "barriers",
+        "lasers",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 6.55,
+      "timingFlag": "ok",
+      "nodesExplored": 555
+    },
+    {
+      "id": 21,
+      "uid": "ch03-l21-capacitor-bay",
+      "chapter": 3,
+      "theme": "power",
+      "name": "Capacitor Bay",
+      "difficulty": "easy",
+      "parTime": 14,
+      "crystals": 3,
+      "mechanics": [
+        "battery"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.93,
+      "timingFlag": "ok",
+      "nodesExplored": 110
+    },
+    {
+      "id": 22,
+      "uid": "ch03-l22-charge-node",
+      "chapter": 3,
+      "theme": "power",
+      "name": "Charge Node",
+      "difficulty": "easy",
+      "parTime": 16,
+      "crystals": 3,
+      "mechanics": [
+        "battery",
+        "recharge"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.73,
+      "timingFlag": "ok",
+      "nodesExplored": 161
+    },
+    {
+      "id": 23,
+      "uid": "ch03-l23-busbar-walk",
+      "chapter": 3,
+      "theme": "power",
+      "name": "Busbar Walk",
+      "difficulty": "easy",
+      "parTime": 16,
+      "crystals": 3,
+      "mechanics": [
+        "battery",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.95,
+      "timingFlag": "ok",
+      "nodesExplored": 966
+    },
+    {
+      "id": 24,
+      "uid": "ch03-l24-relay-bridge",
+      "chapter": 3,
+      "theme": "power",
+      "name": "Relay Bridge",
+      "difficulty": "medium",
+      "parTime": 19,
+      "crystals": 3,
+      "mechanics": [
+        "battery",
+        "moving",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.42,
+      "timingFlag": "ok",
+      "nodesExplored": 148
+    },
+    {
+      "id": 25,
+      "uid": "ch03-l25-substation-gate",
+      "chapter": 3,
+      "theme": "power",
+      "name": "Substation Grid",
+      "difficulty": "medium",
+      "parTime": 20,
+      "crystals": 3,
+      "mechanics": [
+        "battery",
+        "laser",
+        "recharge"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.68,
+      "timingFlag": "ok",
+      "nodesExplored": 39
+    },
+    {
+      "id": 26,
+      "uid": "ch03-l26-inverted-feeder",
+      "chapter": 3,
+      "theme": "power",
+      "name": "Inverted Feeder",
+      "difficulty": "medium",
+      "parTime": 20,
+      "crystals": 3,
+      "mechanics": [
+        "battery",
+        "recharge",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.5,
+      "timingFlag": "ok",
+      "nodesExplored": 127
+    },
+    {
+      "id": 27,
+      "uid": "ch03-l27-coil-reserve",
+      "chapter": 3,
+      "theme": "power",
+      "name": "Coil Reserve",
+      "difficulty": "medium",
+      "parTime": 22,
+      "crystals": 3,
+      "mechanics": [
+        "battery",
+        "moving",
+        "recharge",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.7,
+      "timingFlag": "ok",
+      "nodesExplored": 17136
+    },
+    {
+      "id": 28,
+      "uid": "ch03-l28-fuse-corridor",
+      "chapter": 3,
+      "theme": "power",
+      "name": "Fuse Corridor",
+      "difficulty": "hard",
+      "parTime": 22,
+      "crystals": 3,
+      "mechanics": [
+        "battery",
+        "recharge",
+        "barrier"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.55,
+      "timingFlag": "ok",
+      "nodesExplored": 2532
+    },
+    {
+      "id": 29,
+      "uid": "ch03-l29-surge-vault",
+      "chapter": 3,
+      "theme": "power",
+      "name": "Surge Vault",
+      "difficulty": "hard",
+      "parTime": 24,
+      "crystals": 3,
+      "mechanics": [
+        "battery",
+        "recharge",
+        "crusher",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.52,
+      "timingFlag": "ok",
+      "nodesExplored": 114
+    },
+    {
+      "id": 30,
+      "uid": "ch03-l30-grid-breaker",
+      "chapter": 3,
+      "theme": "power",
+      "name": "Grid Breaker",
+      "difficulty": "hard",
+      "parTime": 26,
+      "crystals": 3,
+      "mechanics": [
+        "battery",
+        "recharge",
+        "laser",
+        "moving",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.8,
+      "timingFlag": "ok",
+      "nodesExplored": 41
+    },
+    {
+      "id": 31,
+      "uid": "ch04-l31-dipole-entry",
+      "chapter": 4,
+      "theme": "polarity",
+      "name": "Dipole Entry",
+      "difficulty": "easy",
+      "parTime": 14,
+      "crystals": 3,
+      "mechanics": [
+        "polarity"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.18,
+      "timingFlag": "ok",
+      "nodesExplored": 75
+    },
+    {
+      "id": 32,
+      "uid": "ch04-l32-phase-lock",
+      "chapter": 4,
+      "theme": "polarity",
+      "name": "Phase Lock",
+      "difficulty": "easy",
+      "parTime": 16,
+      "crystals": 3,
+      "mechanics": [
+        "polarity"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.63,
+      "timingFlag": "ok",
+      "nodesExplored": 63
+    },
+    {
+      "id": 33,
+      "uid": "ch04-l33-inverted-sluice",
+      "chapter": 4,
+      "theme": "polarity",
+      "name": "Inverted Sluice",
+      "difficulty": "easy",
+      "parTime": 17,
+      "crystals": 3,
+      "mechanics": [
+        "polarity",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.52,
+      "timingFlag": "ok",
+      "nodesExplored": 96
+    },
+    {
+      "id": 34,
+      "uid": "ch04-l34-split-corridor",
+      "chapter": 4,
+      "theme": "polarity",
+      "name": "Split Corridor",
+      "difficulty": "medium",
+      "parTime": 19,
+      "crystals": 3,
+      "mechanics": [
+        "polarity",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.8,
+      "timingFlag": "ok",
+      "nodesExplored": 53
+    },
+    {
+      "id": 35,
+      "uid": "ch04-l35-magnetic-curtain",
+      "chapter": 4,
+      "theme": "polarity",
+      "name": "Magnetic Curtain",
+      "difficulty": "medium",
+      "parTime": 20,
+      "crystals": 3,
+      "mechanics": [
+        "polarity",
+        "laser"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 5.37,
+      "timingFlag": "ok",
+      "nodesExplored": 90
+    },
+    {
+      "id": 36,
+      "uid": "ch04-l36-capacitor-phase",
+      "chapter": 4,
+      "theme": "polarity",
+      "name": "Capacitor Phase",
+      "difficulty": "medium",
+      "parTime": 21,
+      "crystals": 3,
+      "mechanics": [
+        "polarity",
+        "battery",
+        "recharge"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.7,
+      "timingFlag": "ok",
+      "nodesExplored": 259
+    },
+    {
+      "id": 37,
+      "uid": "ch04-l37-transit-valve",
+      "chapter": 4,
+      "theme": "polarity",
+      "name": "Transit Valve",
+      "difficulty": "medium",
+      "parTime": 22,
+      "crystals": 3,
+      "mechanics": [
+        "polarity",
+        "moving",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.35,
+      "timingFlag": "ok",
+      "nodesExplored": 50
+    },
+    {
+      "id": 38,
+      "uid": "ch04-l38-coil-stair",
+      "chapter": 4,
+      "theme": "polarity",
+      "name": "Coil Stair",
+      "difficulty": "hard",
+      "parTime": 24,
+      "crystals": 3,
+      "mechanics": [
+        "polarity",
+        "laser",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.63,
+      "timingFlag": "ok",
+      "nodesExplored": 64
+    },
+    {
+      "id": 39,
+      "uid": "ch04-l39-hammer-dipole",
+      "chapter": 4,
+      "theme": "polarity",
+      "name": "Hammer Dipole",
+      "difficulty": "hard",
+      "parTime": 24,
+      "crystals": 3,
+      "mechanics": [
+        "polarity",
+        "crusher"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.8,
+      "timingFlag": "ok",
+      "nodesExplored": 61
+    },
+    {
+      "id": 40,
+      "uid": "ch04-l40-polarity-core",
+      "chapter": 4,
+      "theme": "polarity",
+      "name": "Polarity Nexus",
+      "difficulty": "hard",
+      "parTime": 28,
+      "crystals": 3,
+      "mechanics": [
+        "polarity",
+        "battery",
+        "recharge",
+        "laser",
+        "barrier"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 5.12,
+      "timingFlag": "ok",
+      "nodesExplored": 120
+    },
+    {
+      "id": 41,
+      "uid": "ch05-l41-assembly-pad",
+      "chapter": 5,
+      "theme": "assembly",
+      "name": "Assembly Pad",
+      "difficulty": "easy",
+      "parTime": 18,
+      "crystals": 3,
+      "mechanics": [
+        "crate",
+        "switch"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 7.17,
+      "timingFlag": "ok",
+      "nodesExplored": 9011
+    },
+    {
+      "id": 42,
+      "uid": "ch05-l42-overhead-clamp",
+      "chapter": 5,
+      "theme": "assembly",
+      "name": "Overhead Clamp",
+      "difficulty": "easy",
+      "parTime": 19,
+      "crystals": 3,
+      "mechanics": [
+        "crate",
+        "switch"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 7.08,
+      "timingFlag": "ok",
+      "nodesExplored": 9517
+    },
+    {
+      "id": 43,
+      "uid": "ch05-l43-gantry-drop",
+      "chapter": 5,
+      "theme": "assembly",
+      "name": "Gantry Drop",
+      "difficulty": "medium",
+      "parTime": 20,
+      "crystals": 3,
+      "mechanics": [
+        "crate",
+        "switch"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 10.52,
+      "timingFlag": "ok",
+      "nodesExplored": 4363
+    },
+    {
+      "id": 44,
+      "uid": "ch05-l44-cargo-rail",
+      "chapter": 5,
+      "theme": "assembly",
+      "name": "Cargo Rail",
+      "difficulty": "medium",
+      "parTime": 22,
+      "crystals": 3,
+      "mechanics": [
+        "crate",
+        "switch",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 6.47,
+      "timingFlag": "ok",
+      "nodesExplored": 279
+    },
+    {
+      "id": 45,
+      "uid": "ch05-l45-twin-press",
+      "chapter": 5,
+      "theme": "assembly",
+      "name": "Twin Press",
+      "difficulty": "medium",
+      "parTime": 22,
+      "crystals": 3,
+      "mechanics": [
+        "crate",
+        "switch",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 5.73,
+      "timingFlag": "ok",
+      "nodesExplored": 844
+    },
+    {
+      "id": 46,
+      "uid": "ch05-l46-piston-lock",
+      "chapter": 5,
+      "theme": "assembly",
+      "name": "Piston Lock",
+      "difficulty": "medium",
+      "parTime": 23,
+      "crystals": 3,
+      "mechanics": [
+        "crate",
+        "switch",
+        "laser"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 7.55,
+      "timingFlag": "ok",
+      "nodesExplored": 110000
+    },
+    {
+      "id": 47,
+      "uid": "ch05-l47-polarity-cargo",
+      "chapter": 5,
+      "theme": "assembly",
+      "name": "Polarity Cargo",
+      "difficulty": "hard",
+      "parTime": 24,
+      "crystals": 3,
+      "mechanics": [
+        "crate",
+        "switch",
+        "polarity"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 8.15,
+      "timingFlag": "ok",
+      "nodesExplored": 9622
+    },
+    {
+      "id": 48,
+      "uid": "ch05-l48-crane-elevator",
+      "chapter": 5,
+      "theme": "assembly",
+      "name": "Crane Elevator",
+      "difficulty": "hard",
+      "parTime": 25,
+      "crystals": 3,
+      "mechanics": [
+        "crate",
+        "switch",
+        "moving"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 14.42,
+      "timingFlag": "ok",
+      "nodesExplored": 45732
+    },
+    {
+      "id": 49,
+      "uid": "ch05-l49-stamp-bay",
+      "chapter": 5,
+      "theme": "assembly",
+      "name": "Stamp Bay",
+      "difficulty": "hard",
+      "parTime": 26,
+      "crystals": 3,
+      "mechanics": [
+        "crate",
+        "switch",
+        "crusher"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 6.75,
+      "timingFlag": "ok",
+      "nodesExplored": 110000
+    },
+    {
+      "id": 50,
+      "uid": "ch05-l50-line-finale",
+      "chapter": 5,
+      "theme": "assembly",
+      "name": "Assembly Core",
+      "difficulty": "hard",
+      "parTime": 28,
+      "crystals": 3,
+      "mechanics": [
+        "crate",
+        "switch",
+        "polarity",
+        "laser",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 9.77,
+      "timingFlag": "ok",
+      "nodesExplored": 16316
+    },
+    {
+      "id": 51,
+      "uid": "ch06-l51-thermal-updraft",
+      "chapter": 6,
+      "theme": "foundry",
+      "name": "Thermal Updraft",
+      "difficulty": "easy",
+      "parTime": 14,
+      "crystals": 3,
+      "mechanics": [
+        "zone"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.8,
+      "timingFlag": "ok",
+      "nodesExplored": 107
+    },
+    {
+      "id": 52,
+      "uid": "ch06-l52-float-crucible",
+      "chapter": 6,
+      "theme": "foundry",
+      "name": "Float Crucible",
+      "difficulty": "easy",
+      "parTime": 16,
+      "crystals": 3,
+      "mechanics": [
+        "zone",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.58,
+      "timingFlag": "ok",
+      "nodesExplored": 41
+    },
+    {
+      "id": 53,
+      "uid": "ch06-l53-flux-chimneys",
+      "chapter": 6,
+      "theme": "foundry",
+      "name": "Flux Chimneys",
+      "difficulty": "easy",
+      "parTime": 17,
+      "crystals": 3,
+      "mechanics": [
+        "zone",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.93,
+      "timingFlag": "ok",
+      "nodesExplored": 41
+    },
+    {
+      "id": 54,
+      "uid": "ch06-l54-slag-skimmer",
+      "chapter": 6,
+      "theme": "foundry",
+      "name": "Slag Skimmer",
+      "difficulty": "medium",
+      "parTime": 18,
+      "crystals": 3,
+      "mechanics": [
+        "zone",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.52,
+      "timingFlag": "ok",
+      "nodesExplored": 35
+    },
+    {
+      "id": 55,
+      "uid": "ch06-l55-induction-beams",
+      "chapter": 6,
+      "theme": "foundry",
+      "name": "Induction Beams",
+      "difficulty": "medium",
+      "parTime": 20,
+      "crystals": 3,
+      "mechanics": [
+        "zone",
+        "laser"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 6.32,
+      "timingFlag": "ok",
+      "nodesExplored": 131
+    },
+    {
+      "id": 56,
+      "uid": "ch06-l56-crucible-carrier",
+      "chapter": 6,
+      "theme": "foundry",
+      "name": "Crucible Carrier",
+      "difficulty": "medium",
+      "parTime": 21,
+      "crystals": 3,
+      "mechanics": [
+        "zone",
+        "moving",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.78,
+      "timingFlag": "ok",
+      "nodesExplored": 40
+    },
+    {
+      "id": 57,
+      "uid": "ch06-l57-polarity-furnace",
+      "chapter": 6,
+      "theme": "foundry",
+      "name": "Polarity Furnace",
+      "difficulty": "hard",
+      "parTime": 22,
+      "crystals": 3,
+      "mechanics": [
+        "zone",
+        "polarity",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.43,
+      "timingFlag": "ok",
+      "nodesExplored": 78
+    },
+    {
+      "id": 58,
+      "uid": "ch06-l58-smelter-crush",
+      "chapter": 6,
+      "theme": "foundry",
+      "name": "Smelter Crush",
+      "difficulty": "hard",
+      "parTime": 23,
+      "crystals": 3,
+      "mechanics": [
+        "zone",
+        "crusher"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.75,
+      "timingFlag": "ok",
+      "nodesExplored": 33
+    },
+    {
+      "id": 59,
+      "uid": "ch06-l59-capacitor-vent",
+      "chapter": 6,
+      "theme": "foundry",
+      "name": "Capacitor Vent",
+      "difficulty": "hard",
+      "parTime": 24,
+      "crystals": 3,
+      "mechanics": [
+        "zone",
+        "battery",
+        "recharge",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.8,
+      "timingFlag": "ok",
+      "nodesExplored": 79
+    },
+    {
+      "id": 60,
+      "uid": "ch06-l60-foundry-core",
+      "chapter": 6,
+      "theme": "foundry",
+      "name": "Foundry Crown",
+      "difficulty": "hard",
+      "parTime": 26,
+      "crystals": 3,
+      "mechanics": [
+        "zone",
+        "laser",
+        "barrier",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.83,
+      "timingFlag": "ok",
+      "nodesExplored": 90
+    },
+    {
+      "id": 61,
+      "uid": "ch07-l61-phase-aperture",
+      "chapter": 7,
+      "theme": "quantum",
+      "name": "Phase Aperture",
+      "difficulty": "easy",
+      "parTime": 14,
+      "crystals": 3,
+      "mechanics": [
+        "portal"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.03,
+      "timingFlag": "ok",
+      "nodesExplored": 41
+    },
+    {
+      "id": 62,
+      "uid": "ch07-l62-vertical-splice",
+      "chapter": 7,
+      "theme": "quantum",
+      "name": "Vertical Splice",
+      "difficulty": "easy",
+      "parTime": 16,
+      "crystals": 3,
+      "mechanics": [
+        "portal"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 6.28,
+      "timingFlag": "ok",
+      "nodesExplored": 1275
+    },
+    {
+      "id": 63,
+      "uid": "ch07-l63-dual-links",
+      "chapter": 7,
+      "theme": "quantum",
+      "name": "Dual Links",
+      "difficulty": "medium",
+      "parTime": 18,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 6.07,
+      "timingFlag": "ok",
+      "nodesExplored": 567
+    },
+    {
+      "id": 64,
+      "uid": "ch07-l64-mirror-jump",
+      "chapter": 7,
+      "theme": "quantum",
+      "name": "Mirror Jump",
+      "difficulty": "medium",
+      "parTime": 19,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.42,
+      "timingFlag": "ok",
+      "nodesExplored": 23
+    },
+    {
+      "id": 65,
+      "uid": "ch07-l65-beam-relay",
+      "chapter": 7,
+      "theme": "quantum",
+      "name": "Beam Relay",
+      "difficulty": "medium",
+      "parTime": 20,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "laser"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.02,
+      "timingFlag": "ok",
+      "nodesExplored": 123
+    },
+    {
+      "id": 66,
+      "uid": "ch07-l66-polarity-warp",
+      "chapter": 7,
+      "theme": "quantum",
+      "name": "Polarity Warp",
+      "difficulty": "medium",
+      "parTime": 21,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "polarity"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 2.63,
+      "timingFlag": "ok",
+      "nodesExplored": 46
+    },
+    {
+      "id": 67,
+      "uid": "ch07-l67-drift-transit",
+      "chapter": 7,
+      "theme": "quantum",
+      "name": "Drift Transit",
+      "difficulty": "hard",
+      "parTime": 22,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "zone",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 2.98,
+      "timingFlag": "ok",
+      "nodesExplored": 34
+    },
+    {
+      "id": 68,
+      "uid": "ch07-l68-quantum-lift",
+      "chapter": 7,
+      "theme": "quantum",
+      "name": "Quantum Lift",
+      "difficulty": "hard",
+      "parTime": 24,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "moving",
+        "crusher"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.57,
+      "timingFlag": "ok",
+      "nodesExplored": 285
+    },
+    {
+      "id": 69,
+      "uid": "ch07-l69-cell-transfer",
+      "chapter": 7,
+      "theme": "quantum",
+      "name": "Cell Transfer",
+      "difficulty": "hard",
+      "parTime": 24,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "battery",
+        "recharge",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.77,
+      "timingFlag": "ok",
+      "nodesExplored": 863
+    },
+    {
+      "id": 70,
+      "uid": "ch07-l70-transit-hub",
+      "chapter": 7,
+      "theme": "quantum",
+      "name": "Transit Hub",
+      "difficulty": "hard",
+      "parTime": 28,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "polarity",
+        "laser",
+        "barrier"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.57,
+      "timingFlag": "ok",
+      "nodesExplored": 55
+    },
+    {
+      "id": 71,
+      "uid": "ch08-l71-zero-g-deck",
+      "chapter": 8,
+      "theme": "orbital",
+      "name": "Starlight Deck",
+      "difficulty": "medium",
+      "parTime": 22,
+      "crystals": 3,
+      "mechanics": [
+        "zone",
+        "moving",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.63,
+      "timingFlag": "ok",
+      "nodesExplored": 46
+    },
+    {
+      "id": 72,
+      "uid": "ch08-l72-horizon-span",
+      "chapter": 8,
+      "theme": "orbital",
+      "name": "Horizon Span",
+      "difficulty": "medium",
+      "parTime": 24,
+      "crystals": 3,
+      "mechanics": [
+        "moving",
+        "checkpoint",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.97,
+      "timingFlag": "ok",
+      "nodesExplored": 105
+    },
+    {
+      "id": 73,
+      "uid": "ch08-l73-apogee-warp",
+      "chapter": 8,
+      "theme": "orbital",
+      "name": "Apogee Warp",
+      "difficulty": "hard",
+      "parTime": 24,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "zone",
+        "laser"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.87,
+      "timingFlag": "ok",
+      "nodesExplored": 64
+    },
+    {
+      "id": 74,
+      "uid": "ch08-l74-satellite-lift",
+      "chapter": 8,
+      "theme": "orbital",
+      "name": "Satellite Lift",
+      "difficulty": "hard",
+      "parTime": 25,
+      "crystals": 3,
+      "mechanics": [
+        "battery",
+        "recharge",
+        "moving",
+        "polarity"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.63,
+      "timingFlag": "ok",
+      "nodesExplored": 71
+    },
+    {
+      "id": 75,
+      "uid": "ch08-l75-eclipse-window",
+      "chapter": 8,
+      "theme": "orbital",
+      "name": "Eclipse Window",
+      "difficulty": "hard",
+      "parTime": 25,
+      "crystals": 3,
+      "mechanics": [
+        "barrier",
+        "zone",
+        "spikes",
+        "checkpoint"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.92,
+      "timingFlag": "ok",
+      "nodesExplored": 37
+    },
+    {
+      "id": 76,
+      "uid": "ch08-l76-gyro-ring",
+      "chapter": 8,
+      "theme": "orbital",
+      "name": "Gyro Ring",
+      "difficulty": "hard",
+      "parTime": 26,
+      "crystals": 3,
+      "mechanics": [
+        "crusher",
+        "moving",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.9,
+      "timingFlag": "ok",
+      "nodesExplored": 57
+    },
+    {
+      "id": 77,
+      "uid": "ch08-l77-cargo-airlock",
+      "chapter": 8,
+      "theme": "orbital",
+      "name": "Cargo Airlock",
+      "difficulty": "hard",
+      "parTime": 26,
+      "crystals": 3,
+      "mechanics": [
+        "crate",
+        "switch",
+        "zone"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 6.57,
+      "timingFlag": "ok",
+      "nodesExplored": 258
+    },
+    {
+      "id": 78,
+      "uid": "ch08-l78-zenith-beams",
+      "chapter": 8,
+      "theme": "orbital",
+      "name": "Zenith Beams",
+      "difficulty": "hard",
+      "parTime": 27,
+      "crystals": 3,
+      "mechanics": [
+        "laser",
+        "zone",
+        "checkpoint"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.42,
+      "timingFlag": "ok",
+      "nodesExplored": 32
+    },
+    {
+      "id": 79,
+      "uid": "ch08-l79-orbit-transfer",
+      "chapter": 8,
+      "theme": "orbital",
+      "name": "Orbit Transfer",
+      "difficulty": "master",
+      "parTime": 28,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "moving",
+        "polarity",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.65,
+      "timingFlag": "ok",
+      "nodesExplored": 51
+    },
+    {
+      "id": 80,
+      "uid": "ch08-l80-observatory-apex",
+      "chapter": 8,
+      "theme": "orbital",
+      "name": "Observatory Apex",
+      "difficulty": "master",
+      "parTime": 30,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "zone",
+        "laser",
+        "moving",
+        "checkpoint"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.93,
+      "timingFlag": "ok",
+      "nodesExplored": 34
+    },
+    {
+      "id": 81,
+      "uid": "ch09-l81-breach-alert",
+      "chapter": 9,
+      "theme": "containment",
+      "name": "Breach Alert",
+      "difficulty": "hard",
+      "parTime": 24,
+      "crystals": 3,
+      "mechanics": [
+        "barrier",
+        "polarity",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 5.08,
+      "timingFlag": "ok",
+      "nodesExplored": 144
+    },
+    {
+      "id": 82,
+      "uid": "ch09-l82-rupture-grid",
+      "chapter": 9,
+      "theme": "containment",
+      "name": "Rupture Grid",
+      "difficulty": "hard",
+      "parTime": 26,
+      "crystals": 3,
+      "mechanics": [
+        "battery",
+        "recharge",
+        "laser",
+        "barrier"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.52,
+      "timingFlag": "ok",
+      "nodesExplored": 114
+    },
+    {
+      "id": 83,
+      "uid": "ch09-l83-falling-deck",
+      "chapter": 9,
+      "theme": "containment",
+      "name": "Falling Deck",
+      "difficulty": "hard",
+      "parTime": 26,
+      "crystals": 3,
+      "mechanics": [
+        "zone",
+        "crusher",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.92,
+      "timingFlag": "ok",
+      "nodesExplored": 78
+    },
+    {
+      "id": 84,
+      "uid": "ch09-l84-severed-link",
+      "chapter": 9,
+      "theme": "containment",
+      "name": "Severed Link",
+      "difficulty": "hard",
+      "parTime": 27,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "laser",
+        "barrier",
+        "checkpoint"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 2.58,
+      "timingFlag": "ok",
+      "nodesExplored": 80
+    },
+    {
+      "id": 85,
+      "uid": "ch09-l85-lockdown-cargo",
+      "chapter": 9,
+      "theme": "containment",
+      "name": "Lockdown Cargo",
+      "difficulty": "hard",
+      "parTime": 28,
+      "crystals": 3,
+      "mechanics": [
+        "crate",
+        "switch",
+        "laser",
+        "barrier"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 7.83,
+      "timingFlag": "ok",
+      "nodesExplored": 110000
+    },
+    {
+      "id": 86,
+      "uid": "ch09-l86-blast-corridor",
+      "chapter": 9,
+      "theme": "containment",
+      "name": "Blast Corridor",
+      "difficulty": "master",
+      "parTime": 28,
+      "crystals": 3,
+      "mechanics": [
+        "crusher",
+        "zone",
+        "checkpoint"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.8,
+      "timingFlag": "ok",
+      "nodesExplored": 31
+    },
+    {
+      "id": 87,
+      "uid": "ch09-l87-polarity-alarm",
+      "chapter": 9,
+      "theme": "containment",
+      "name": "Polarity Alarm",
+      "difficulty": "master",
+      "parTime": 28,
+      "crystals": 3,
+      "mechanics": [
+        "polarity",
+        "moving",
+        "laser",
+        "spikes"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.52,
+      "timingFlag": "ok",
+      "nodesExplored": 103
+    },
+    {
+      "id": 88,
+      "uid": "ch09-l88-arc-shaft",
+      "chapter": 9,
+      "theme": "containment",
+      "name": "Arc Shaft",
+      "difficulty": "master",
+      "parTime": 29,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "zone",
+        "battery",
+        "recharge"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.6,
+      "timingFlag": "ok",
+      "nodesExplored": 54
+    },
+    {
+      "id": 89,
+      "uid": "ch09-l89-hazard-relay",
+      "chapter": 9,
+      "theme": "containment",
+      "name": "Hazard Relay",
+      "difficulty": "master",
+      "parTime": 30,
+      "crystals": 3,
+      "mechanics": [
+        "laser",
+        "barrier",
+        "crusher",
+        "checkpoint"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 5.23,
+      "timingFlag": "ok",
+      "nodesExplored": 166
+    },
+    {
+      "id": 90,
+      "uid": "ch09-l90-containment-exit",
+      "chapter": 9,
+      "theme": "containment",
+      "name": "Final Bulkhead",
+      "difficulty": "master",
+      "parTime": 32,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "polarity",
+        "laser",
+        "barrier",
+        "checkpoint"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.73,
+      "timingFlag": "ok",
+      "nodesExplored": 1605
+    },
+    {
+      "id": 91,
+      "uid": "ch10-l91-core-threshold",
+      "chapter": 10,
+      "theme": "core",
+      "name": "Core Threshold",
+      "difficulty": "master",
+      "parTime": 26,
+      "crystals": 3,
+      "mechanics": [
+        "zone",
+        "polarity",
+        "laser"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.8,
+      "timingFlag": "ok",
+      "nodesExplored": 60
+    },
+    {
+      "id": 92,
+      "uid": "ch10-l92-event-horizon",
+      "chapter": 10,
+      "theme": "core",
+      "name": "Event Horizon",
+      "difficulty": "master",
+      "parTime": 28,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "zone",
+        "laser",
+        "checkpoint"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 2.93,
+      "timingFlag": "ok",
+      "nodesExplored": 36
+    },
+    {
+      "id": 93,
+      "uid": "ch10-l93-capacitor-spire",
+      "chapter": 10,
+      "theme": "core",
+      "name": "Capacitor Spire",
+      "difficulty": "master",
+      "parTime": 30,
+      "crystals": 3,
+      "mechanics": [
+        "battery",
+        "recharge",
+        "polarity",
+        "barrier"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.68,
+      "timingFlag": "ok",
+      "nodesExplored": 3372
+    },
+    {
+      "id": 94,
+      "uid": "ch10-l94-core-freight",
+      "chapter": 10,
+      "theme": "core",
+      "name": "Core Freight",
+      "difficulty": "master",
+      "parTime": 30,
+      "crystals": 3,
+      "mechanics": [
+        "crate",
+        "switch",
+        "polarity",
+        "zone"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 8.93,
+      "timingFlag": "ok",
+      "nodesExplored": 930
+    },
+    {
+      "id": 95,
+      "uid": "ch10-l95-accretion-run",
+      "chapter": 10,
+      "theme": "core",
+      "name": "Accretion Run",
+      "difficulty": "master",
+      "parTime": 30,
+      "crystals": 3,
+      "mechanics": [
+        "moving",
+        "crusher",
+        "spikes",
+        "checkpoint"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.65,
+      "timingFlag": "ok",
+      "nodesExplored": 74
+    },
+    {
+      "id": 96,
+      "uid": "ch10-l96-harmonic-warp",
+      "chapter": 10,
+      "theme": "core",
+      "name": "Harmonic Warp",
+      "difficulty": "master",
+      "parTime": 30,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "laser",
+        "barrier",
+        "checkpoint"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.57,
+      "timingFlag": "ok",
+      "nodesExplored": 75
+    },
+    {
+      "id": 97,
+      "uid": "ch10-l97-flux-gauntlet",
+      "chapter": 10,
+      "theme": "core",
+      "name": "Flux Gauntlet",
+      "difficulty": "master",
+      "parTime": 30,
+      "crystals": 3,
+      "mechanics": [
+        "zone",
+        "laser",
+        "spikes",
+        "checkpoint"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.07,
+      "timingFlag": "ok",
+      "nodesExplored": 80
+    },
+    {
+      "id": 98,
+      "uid": "ch10-l98-singularity-vault",
+      "chapter": 10,
+      "theme": "core",
+      "name": "Singularity Vault",
+      "difficulty": "master",
+      "parTime": 32,
+      "crystals": 3,
+      "mechanics": [
+        "battery",
+        "recharge",
+        "portal",
+        "polarity",
+        "checkpoint"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 3.22,
+      "timingFlag": "ok",
+      "nodesExplored": 36
+    },
+    {
+      "id": 99,
+      "uid": "ch10-l99-stabilizer-ring",
+      "chapter": 10,
+      "theme": "core",
+      "name": "Stabilizer Ring",
+      "difficulty": "master",
+      "parTime": 34,
+      "crystals": 3,
+      "mechanics": [
+        "moving",
+        "laser",
+        "crusher",
+        "barrier",
+        "checkpoint"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.6,
+      "timingFlag": "ok",
+      "nodesExplored": 92
+    },
+    {
+      "id": 100,
+      "uid": "ch10-l100-escape-shuttle",
+      "chapter": 10,
+      "theme": "core",
+      "name": "Escape Shuttle",
+      "difficulty": "master",
+      "parTime": 38,
+      "crystals": 3,
+      "mechanics": [
+        "portal",
+        "zone",
+        "polarity",
+        "battery",
+        "recharge",
+        "laser",
+        "checkpoint"
+      ],
+      "geometryOk": true,
+      "validationStatus": "simulation",
+      "solverClearTime": 4.07,
+      "timingFlag": "ok",
+      "nodesExplored": 169
+    }
+  ]
+}

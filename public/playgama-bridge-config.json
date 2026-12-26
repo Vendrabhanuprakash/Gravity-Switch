@@ -1,0 +1,15 @@
+{
+  "$schema": "https://bridge.playgama.com/v1/stable/schema.json",
+  "platforms": {},
+  "advertisement": {
+    "interstitial": {
+      "preloadOnStart": false
+    },
+    "rewarded": {
+      "preloadOnStart": false
+    }
+  },
+  "payments": [],
+  "leaderboards": [],
+  "sendAnalyticsEvents": true
+}

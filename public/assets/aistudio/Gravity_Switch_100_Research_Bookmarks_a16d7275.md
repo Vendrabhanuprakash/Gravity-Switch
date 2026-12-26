@@ -1,0 +1,123 @@
+# Gravity Switch — 100 research bookmarks
+
+Research screening, 26 December 2026. This is a curated reading list drawn from search-result abstracts, descriptions, developer talks, publisher pages and official documentation; it is not a claim to have read every book or played every title in full. Catalog listings are market references, not proof of financial success. Use original assets and levels.
+
+## Game design books and narrative references
+
+1. [Level Up! The Guide to Great Video Game Design, 3rd Edition | Wiley](https://www.wiley.com/en-in/level-up%21-the-guide-to-great-video-game-design-3rd-edition-p-9781394298761)
+2. [The Art of Game Design - 1st Edition | Elsevier Shop](https://shop.elsevier.com/books/the-art-of-game-design/schell/978-0-12-369496-6)
+3. [Rules of Play](https://mitpress.mit.edu/9780262240451/rules-of-play/)
+4. [Game Design Workshop | ScienceDirect](https://www.sciencedirect.com/book/9780240809748/game-design-workshop)
+5. [The Game Design Reader](https://mitpress.mit.edu/9780262195362/the-game-design-reader/)
+6. [Game Feel - 1st Edition | Elsevier Shop](https://shop.elsevier.com/books/game-feel/swink/978-0-12-374328-2)
+7. [A Closed and Common Orbit — Becky Chambers](https://www.otherscribbles.com/closedandcommon/)
+8. [All Systems Red](https://us.macmillan.com/books/9781250214713/allsystemsred/)
+9. [A Playful Production Process](https://mitpress.mit.edu/9780262045513/a-playful-production-process/)
+10. [Video Game Level Design: How to Create Video Games with Emotion, Interaction, and Engagement: Michael Salmond: Bloomsbury Academic - Bloomsbury](https://www.bloomsbury.com/us/video-game-level-design-9781350015722/)
+
+## Industry talks, workshops and level-design practice
+
+11. [Level Design is Game Design by Patrick Curry](https://patrickcurry.com/leveldesign/)
+12. [GDC Vault - Level Design Workshop: Designing 'Celeste'](https://www.gdcvault.com/play/1024307/contactUs)
+13. [Celeste & Forgiveness](https://www.mattmakesgames.com/articles/celeste_and_forgiveness/index.html)
+14. [How To Improve Your Jumping Mechanics In GameMaker | GameMaker](https://gamemaker.io/en/blog/flynn-advanced-jump-mechanics)
+15. [Developing Puzzle Design - Portal 2 by Jack Beddows](https://jack-beddows.itch.io/learning-puzzle-design-portal-2)
+16. [Overview | MakeCode Arcade Platformer Level Design | Adafruit Learning System](https://learn.adafruit.com/makecode-arcade-platform-level/overview)
+17. [Designing fun platforming levels](https://developer.amazon.com/apps-and-games/blogs/2017/12/platforming-level-design-tips)
+18. [GDC Vault - Independent Games Summit: Building the World of 'Webbed': A Painter's Approach to Level Design](https://gdcvault.com/play/1029175/Independent-Games-Summit-Building-the)
+19. [Development Workflow Chapter 4: Level Design (Part 1) | GB Studio Central](https://gbstudiocentral.com/tips/dwf-chapter-4-p1/)
+20. [godot-platformer-2d/GAME_CONCEPT.org at master · gdquest-demos/godot-platformer-2d · GitHub](https://github.com/gdquest-demos/godot-platformer-2d/blob/master/GAME_CONCEPT.org)
+21. [Platformer Toolkit by Game Maker's Toolkit](https://gmtk.itch.io/platformer-toolkit)
+22. [Game Design and Development - Free Tutorial](https://www.construct.net/en/tutorials/game-design-development-563)
+23. [3D Platformer Level Design: Definition, Process](https://gamedesignskills.com/game-design/3d-platformer-level-design/)
+24. [Level Design Document - Open Surge Engine Wiki](https://wiki.opensurge2d.org/Level_Design_Document)
+25. [The 100 Games That Taught Me Game Design - by Mark Brown](https://gmtk.substack.com/p/the-100-games-that-taught-me-game)
+26. [Platformer Game Design (Definition, Fundamentals, Mechanics)](https://gamedesignskills.com/game-design/platformer/)
+27. [VIDEO: Nintendo's level design secrets in four steps - MCV/DEVELOP](https://mcvuk.com/business-news/publishing/video-nintendos-level-design-secrets-in-four-steps/)
+28. [A Case Study of Function Force](https://mtreanor.com/publications/mp2018_function_force.pdf#page=11)
+29. [The Structure of Fun: Learning from Super Mario 3D Land's Director](https://www.gamedeveloper.com/design/the-structure-of-fun-learning-from-i-super-mario-3d-land-i-s-director)
+30. [GDC Vault - What Happened Here? Environmental Storytelling](https://www.gdcvault.com/play/1012647/What-Happened-Here-Environmental.)
+
+## Research, player psychology and computational level design
+
+31. [The Impact of Tutorials on Games of Varying Complexity](https://grail.cs.washington.edu/projects/game-abtesting/chi2012/)
+32. [Implementing Adaptive Game Difficulty Balancing in Serious Games | IEEE Journals & Magazine | IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/8258980)
+33. [Player Experience of Needs Satisfaction (PENS) – selfdeterminationtheory.org](https://selfdeterminationtheory.org/player-experience-of-needs-satisfaction-pens/)
+34. [Personalized content, engagement, and monetization in a mobile puzzle game](https://research-information.bris.ac.uk/en/publications/personalized-content-engagement-and-monetization-in-a-mobile-puzz/)
+35. [MarioGPT: Open-Ended Text2Level Generation through Large Language Models](https://papers.neurips.cc/paper_files/paper/2023/hash/a9bbeb2858dfbdbd4c19814e5d80ec60-Abstract-Conference.html)
+36. [PlayMapper: Illuminating Design Spaces of Platform Games](https://ieee-cog.org/2019/papers/paper_196.pdf#page=1)
+37. [Experience-Driven PCG via Reinforcement Learning: A Super Mario Bros Study](https://arxiv.org/abs/2106.15877)
+38. [Evaluating the Expressive Range of Super Mario Bros Level Generators](https://www.mdpi.com/1999-4893/17/7/307)
+39. [Super Mario as a String: Platformer Level Generation Via LSTMs](https://dl.digra.org/index.php/dl/article/view/752)
+40. [Mario Level Generator using Answer Set Programming](https://sgoutam.github.io/assets/pdf/pubs/reports/mario-asp.pdf#page=1)
+41. [Learning Player Tailored Content From Observation: Platformer Level Generation from Video Traces Using LSTMs](https://cdn.aaai.org/ojs/12895/12895-52-16412-1-2-20201228.pdf#page=1)
+42. [A Multi-population Genetic Algorithm for Procedural Generation of Levels for Platform Games.](https://homepages.dcc.ufmg.br/~lferreira/assets/papers/2014/gecco-mario.pdf#page=1)
+43. [Generating Levels That Teach Mechanics](https://arxiv.org/abs/1807.06734)
+44. [Intentional Computational Level Design](https://arxiv.org/abs/1904.08972)
+45. [Evolving Mario Levels in the Latent Space of a Deep Convolutional Generative Adversarial Network](https://arxiv.org/abs/1805.00728)
+
+## Mobile technology and accessibility
+
+46. [Improving HTML5 canvas performance  |  Articles  |  web.dev](https://web.dev/articles/canvas-performance)
+47. [Animation performance and frame rate - Performance | MDN](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Animation_performance_and_frame_rate)
+48. [Window: requestAnimationFrame() method - Web APIs | MDN](https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame.)
+49. [Web performance guides - Performance | MDN](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides)
+50. [Performance fundamentals - Performance | MDN](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Fundamentals)
+51. [XBOX Accessibility Guideline 107 - Microsoft Game Dev | Microsoft Learn](https://learn.microsoft.com/en-my/gaming/accessibility/xbox-accessibility-guidelines/107)
+52. [Optimizing canvas - Web APIs | MDN](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Optimizing_canvas)
+53. [Video game controls: how to plan for phone and computer](https://unity.com/blog/video-game-controls-phone-or-computer)
+54. [Basic – Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/basic/)
+55. [Profiling mobile HTML5 apps with Chrome DevTools  |  Articles  |  web.dev](https://web.dev/articles/mobile-profiling)
+56. [XBOX Accessibility Guideline 101 - Microsoft Game Dev | Microsoft Learn](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/101)
+57. [Xbox Accessibility Guidelines - Microsoft Game Dev | Microsoft Learn](https://learn.microsoft.com/gaming/accessibility/guidelines)
+58. [Use simple clear language – Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/use-simple-clear-language/)
+59. [Window: devicePixelRatio property - Web APIs | MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio)
+60. [touch-action CSS property - CSS | MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/touch-action)
+61. [XBOX Accessibility Guideline 108 - Microsoft Game Dev | Microsoft Learn](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/108)
+62. [Use tools to measure performance  |  Articles  |  web.dev](https://web.dev/articles/performance-audit-tools?hl=en)
+63. [Page Visibility API - Web APIs | MDN](https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API.)
+64. [PointerEvent - Web APIs | MDN](https://developer.mozilla.org/en-US/docs/Web/API/PointerEvent)
+65. [Adaptive loading: Improving web performance on slow devices  |  Articles  |  web.dev](https://web.dev/articles/adaptive-loading-cds-2019)
+
+## Playgama competitor and adjacent game catalog
+
+66. [Gravity Speed Run: Skill Platformer | Playgama](https://playgama.com/EN/game/gravity-speed-run)
+67. [Gravity Sort: Puzzle | Relaxing Logic Game | Playgama](https://playgama.com/game/gravity-sort-puzzle)
+68. [Geometry Maze Maps V2 Puzzle Platformer | Playgama](https://playgama.com/game/geometry-maze-maps-v2)
+69. [CubeGate Puzzle-Platformer | Playgama](https://playgama.com/EN/game/cubegate)
+70. [Pixi Platform Adventure Game | Playgama](https://playgama.com/game/pixi-platform)
+71. [Rolling In Gears: A Physics Puzzle Platformer | Playgama](https://playgama.com/game/rolling-in-gears)
+72. [Capy Jump: 2D Platformer Skill Game | Playgama](https://playgama.com/game/capy-jump)
+73. [Cargo Path Puzzle: Logic Platformer | Playgama](https://playgama.com/game/cargo-path-puzzle)
+74. [A Block Too Many: Puzzle Stacking Game | Playgama](https://playgama.com/EN/game/a-block-too-many)
+75. [Heart Box: Physics Puzzle Game | Playgama](https://playgama.com/EN/game/heart-box)
+76. [Puzzle Candle: Challenging Puzzle Platformer | Playgama](https://playgama.com/EN/game/puzzle-candle)
+77. [Red Hardcore Platformer: Skill Puzzle Game | Playgama](https://playgama.com/EN/game/red-hardcore-platformer)
+78. [Crazy Sheep Skill Puzzle-Platformer | Playgama](https://playgama.com/game/crazy-sheep)
+79. [SpinWhisker 2D Puzzle-Platformer | Playgama](https://playgama.com/EN/game/spinwhisker)
+80. [Jiffy: Retro Action Platformer | Playgama](https://playgama.com/EN/game/jiffy)
+81. [Powerize: Reverse Platformer Puzzle Game | Playgama](https://playgama.com/game/powerize)
+82. [Syntagma: Puzzle Adventure Platformer | Playgama](https://playgama.com/game/syntagma)
+83. [Blindbot: Cyberpunk Logic Puzzle | Playgama](https://playgama.com/EN/game/blindbot)
+84. [OrbaDrone - Robot Escape | Adventure Game | Playgama](https://playgama.com/EN/game/Orbadrone-robot-escape)
+85. [Gravity Run: Endless Gravity-Flipping Runner | Playgama](https://playgama.com/game/gravity-run)
+
+## Publishing, measurement and commercial practice
+
+86. [Technical Requirements | Playgama](https://wiki.playgama.com/playgama/game-requirements/technical-requirements)
+87. [Playgama for Developers: Maximize Your HTML5 Game Revenue](https://playgama.com/developers)
+88. [GitHub - Playgama/playgama-plugins · GitHub](https://github.com/Playgama/playgama-plugins)
+89. [Funnels - GameAnalytics Documentation](https://docs.gameanalytics.com/products-and-features/analytics-iq/funnels/)
+90. [Understanding Game Metrics for Web - Playgama Blog](https://playgama.com/blog/uncategorized/understanding-game-metrics-for-web/)
+91. [What are the differences between CrazyGames Basic Launch and Full Launch?](https://playgama.com/blog/business-faqs/what-are-the-differences-between-crazygames-basic-launch-and/)
+92. [Why should indie browser game developers avoid paid user acquisition early?](https://playgama.com/blog/business-faqs/why-should-indie-browser-game-developers-avoid-paid-user-acq/)
+93. [Payments and Statistics | Playgama](https://wiki.playgama.com/playgama/faq/payments-and-statistics)
+94. [Built a game with AI? Get real players, ad revenue, and analytics your agent can act on - Playgama Blog](https://playgama.com/blog/main/built-a-game-with-ai-get-your-first-players-and-ad-revenue-with-playgama-mcp/)
+95. [Submitting a Game | Playgama](https://wiki.playgama.com/playgama/faq/submitting-a-game)
+96. [2025 Mobile Gaming Benchmarks — GameAnalytics](https://www.gameanalytics.com/reports/2025-mobile-gaming-benchmarks?hss_channel=tw-153729505)
+97. [Which monetization metrics can I track for a web game?](https://playgama.com/blog/business-faqs/which-monetization-metrics-can-i-track-for/)
+98. [What player retention benchmarks define success on web game portals?](https://playgama.com/blog/business-faqs/what-player-retention-benchmarks-define-success-on-web-game/)
+99. [Playgama MCP: Your Agent Publishes, We Bring the Players](https://playgama.com/mcp/)
+100. [What are best placement practices for ads to avoid ruining player experience?](https://playgama.com/blog/business-faqs/what-are-best-placement-practices-for-ads-to-avoid-ruining-p/)
+
+

@@ -1,0 +1,24 @@
+GRAVITY SWITCH: ESCAPE THE IMPOSSIBLE (v1.0.0)
+Studio: VBP Games
+Third-Party Software Notices
+
+This production package includes the following open-source libraries:
+
+1. @playgama/bridge (v2.5.3)
+   License: LGPL-3.0-or-later
+   Repository: https://github.com/Playgama/bridge
+   Copyright: Playgama
+
+2. react (v19.3.1) & react-dom (v19.3.1)
+   License: MIT
+   Repository: https://github.com/facebook/react
+   Copyright: Meta Platforms, Inc. and affiliates.
+
+3. lucide-react (v0.546.0)
+   License: ISC
+   Repository: https://github.com/lucide-icons/lucide
+   Copyright: Lucide Contributors
+
+All in-game graphics, robot designs, level layouts, and procedural Web Audio
+effects are original creations for Gravity Switch: Escape the Impossible by
+VBP Games.

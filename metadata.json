@@ -1,0 +1,6 @@
+{
+  "name": "Gravity Switch - Escape the Impossible",
+  "description": "A sleek futuristic 2D gravity-switching platform puzzle game with 100 handcrafted levels across 10 chapters, hazards, energy crystals, and responsive touch and keyboard controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
